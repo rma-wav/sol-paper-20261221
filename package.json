@@ -1,0 +1,1 @@
+{"description":"Regime-gated risk-adjusted momentum bot for hourly Solana bars on make.fun","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"sol-paper-20261221","private":true,"type":"module","version":"1.0.0"}
